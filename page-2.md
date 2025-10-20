@@ -2,10 +2,10 @@
 ## Table of contents
 
 1. [Tasks](#Tasks)<br>
-1.1 [Create Table](#Create-Table)<br>
-1.2 [Create link and e-mail link](#Create-link-and-e\-mail-link)<br>
-1.3 [Image & Text](#Image-and-Text)<br>
-1.4 [Youtube video](#Youtube-video)
+1.1 [Create Table](#create-Table)<br>
+1.2 [Create link and e-mail link](#create-link-and-e-mail-link)<br>
+1.3 [Image & Text](#image-and-Text)<br>
+1.4 [Youtube video](#youtube-video)
 
 # Tasks
 ## Create Table
