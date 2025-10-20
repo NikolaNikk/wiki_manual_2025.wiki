@@ -24,3 +24,4 @@ To complete this task follow these steps:
 [Department CST](https://kst.tugab.bg)<br>
 [Test E-mail](mailto:test@test.com)<br>
 
+## Image
