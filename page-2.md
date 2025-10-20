@@ -1,10 +1,12 @@
 # Header
 ## Table of contents
 
-
+1. [Tasks](#Tasks)
+1.1 [Create Table](#Create-Table)
+1.2 [Create link and e-mail link](#Create-link-end-e-email-link)
 
 # Tasks
-## Create table
+## Create Table
 
 The purpose of this task is to demonstrate how to create a table in GitHub wiki.
 To complete this task follow these steps:
