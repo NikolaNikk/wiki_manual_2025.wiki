@@ -24,8 +24,8 @@ To complete this task follow these steps:
 [Department CST](https://kst.tugab.bg)<br>
 [Test E-mail](mailto:test@test.com)<br>
 
-## Image
+## Image & Text
+
 ![image](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/giza.jpg)
 
-##Text
-[text](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/The%20wind%20hummed%20through%20the%20ruste.txt)
+[The wind hummed through the ruste.txt](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/The%20wind%20hummed%20through%20the%20ruste.txt)](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/The%20wind%20hummed%20through%20the%20ruste.txt)
