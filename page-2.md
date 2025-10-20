@@ -3,7 +3,7 @@
 
 1. [Tasks](#Tasks)<br>
 1.1 [Create Table](#Create-Table)<br>
-1.2 [Create link and e-mail link](#Create-link-end-e-email-link)<br>
+1.2 [Create link and e-mail link](#Create-link-and-e\-mail-link)<br>
 1.3 [Image & Text](#Image-&-Text)<br>
 1.4 [Youtube video](#Youtube-video)
 
