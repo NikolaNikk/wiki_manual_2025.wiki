@@ -25,4 +25,7 @@ To complete this task follow these steps:
 [Test E-mail](mailto:test@test.com)<br>
 
 ## Image
-![image](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/The%20wind%20hummed%20through%20the%20ruste.txt)
+![image](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/giza.jpg)
+
+##Text
+[text](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/The%20wind%20hummed%20through%20the%20ruste.txt)
