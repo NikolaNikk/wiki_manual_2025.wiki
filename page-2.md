@@ -4,7 +4,7 @@
 1. [Tasks](#Tasks)<br>
 1.1 [Create Table](#Create-Table)<br>
 1.2 [Create link and e-mail link](#Create-link-and-e\-mail-link)<br>
-1.3 [Image & Text](#Image-&-Text)<br>
+1.3 [Image & Text](#Image-and-Text)<br>
 1.4 [Youtube video](#Youtube-video)
 
 # Tasks
@@ -26,7 +26,7 @@ To complete this task follow these steps:
 [Department CST](https://kst.tugab.bg)<br>
 [Test E-mail](mailto:test@test.com)<br>
 
-## Image & Text
+## Image and Text
 
 ![image](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/giza.jpg)
 
