@@ -30,3 +30,9 @@ To complete this task follow these steps:
 ![image](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/giza.jpg)
 
 [The wind hummed through the ruste.txt](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/The%20wind%20hummed%20through%20the%20ruste.txt)]
+
+## Youtube video
+<div>
+   <a href="https://www.youtube.com/watch?v=zHt1IEgEISo">
+   <img src="https://i.ytimg.com/vi/zHt1IEgEISo/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAgGremWHFEBbMUDZEheo0-dG0b2w">
+</div>
