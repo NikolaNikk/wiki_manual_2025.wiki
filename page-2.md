@@ -3,7 +3,8 @@
 
 1. [Tasks](#Tasks)<br>
 1.1 [Create Table](#Create-Table)<br>
-1.2 [Create link and e-mail link](#Create-link-end-e-email-link)
+1.2 [Create link and e-mail link](#Create-link-end-e-email-link)<br>
+1.3 [Image & Text](#Image-&-Text)
 
 # Tasks
 ## Create Table
@@ -28,4 +29,4 @@ To complete this task follow these steps:
 
 ![image](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/giza.jpg)
 
-[The wind hummed through the ruste.txt](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/The%20wind%20hummed%20through%20the%20ruste.txt)](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/The%20wind%20hummed%20through%20the%20ruste.txt)
+[The wind hummed through the ruste.txt](https://github.com/NikolaNikk/wiki_manual_2025/blob/main/The%20wind%20hummed%20through%20the%20ruste.txt)]
