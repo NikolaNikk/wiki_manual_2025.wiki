@@ -37,3 +37,10 @@ To complete this task follow these steps:
    <a href="https://www.youtube.com/watch?v=zHt1IEgEISo">
    <img src="https://i.ytimg.com/vi/zHt1IEgEISo/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAgGremWHFEBbMUDZEheo0-dG0b2w">
 </div>
+
+## Bold, Italic, Underline
+
+**This text is bold.**<br>
+*This text is Italic.*<br>
+<ins>This text is Underlined.</ins><br>
+<ins>***This text is Bold, Italic and Underlined***</ins>
