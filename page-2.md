@@ -5,7 +5,8 @@
 1.1 [Create Table](#create-Table)<br>
 1.2 [Create link and e-mail link](#create-link-and-e-mail-link)<br>
 1.3 [Image & Text](#image-and-Text)<br>
-1.4 [Youtube video](#youtube-video)
+1.4 [Youtube video](#youtube-video)<br>
+1.5 [Bold, Italic, Underline](#Bold-Italic-Underline)<br>
 
 # Tasks
 ## Create Table
@@ -43,4 +44,5 @@ To complete this task follow these steps:
 **This text is bold.**<br>
 *This text is Italic.*<br>
 <ins>This text is Underlined.</ins><br>
-<ins>***This text is Bold, Italic and Underlined***</ins>
+<ins>***This text is Bold, Italic and Underlined***</ins><br>
+This text has all 3 separately **Bold**, *Italic*, <ins>Underlined</ins>.
